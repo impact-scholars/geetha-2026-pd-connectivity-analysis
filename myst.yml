@@ -1,7 +1,4 @@
 version: 1
-extends:
-- https://raw.githubusercontent.com/impact-scholars/impact-scholars.github.io/v0.2.0/nexus.yml
-- https://raw.githubusercontent.com/impact-scholars/isp-actions-config/v0.2.0/isp-micropublication-2025.yml
 
 project:
   authors:
@@ -66,6 +63,8 @@ project:
   github: https://github.com/impact-scholars/geetha-2026-pd-connectivity-analysis
   options:
     youtube: https://youtu.be/GHNo40Xe5J0?t=2443
+    oaktree-sapling:
+      edition: isp-micropublication-2025
   downloads:
   - title: Seminar Presentation
     url: https://youtu.be/GHNo40Xe5J0?t=2443
@@ -75,7 +74,6 @@ project:
   exports:
   - format: typst
     id: typst-pdf
-    template: https://github.com/impact-scholars/isp-lapreprint-typst.git
     articles:
     - file: index.md
       title:
